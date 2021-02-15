@@ -1,0 +1,1 @@
+[Documentation is available via the GitHub page.](//rythenglyth.github.io/gosh)
